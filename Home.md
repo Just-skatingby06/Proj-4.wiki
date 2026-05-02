@@ -77,9 +77,16 @@ To create a culture in my startup, it starts with me. I want my team members to 
 2.C. Summary
 Remember your why, don’t be a wuss.
 
+3.B. Board
+First guy I’ll have on my board is Wade. This dude is very technically sound when it comes to all things IT (Information Tech) operations and currently works for an IT company. He has numerous IT certs including the common ones in networking, security, but also other helpful niche certifications like mobile security and programming for mobile devices. I want this guy on my board because he does it all in the IT side of things and has extensive experience with pen testing, computer networks, and the know hows of securing data securely. He actively adds to his skill set constantly and surrounds himself with people he can learn from. He is also very generous with teaching someone about a topic because he is passionate about IT. Someone like him can be a tremendous asset for my startup.
+
+Second guy I’ll have on my board is Sanders. He is an outdoors person and into water activities, having done scuba, surf, and also hikes. I believe he also has experience with actual search and rescue or have supported similar activities. I chose this guy to be on my board because it seems like everything he does, he excels and I want that kind of confidence in my team. When I’ve been around him, I can tell he has an air of confidence, and he’s brave; he does jiu jitsu and MMA. He also has a background with analyzing sets of data and making a plan or decision based on said data. He’s someone others would look up to, get inspired and tackle and accomplish a hard task.
+
+Third person I’ll have on my board is Theo. This dude has a bachelors, is an ace programmer, curious with hardware, and a genuinely good guy. I’ve worked with him for a little bit and his ability to write programs from scratch, solve problems, and just being a joy to be around is amazing. I chose him to be on my board because he’s not only technically sound with computers, but also real passionate about helping others. He volunteers a lot in the local food bank when I worked with him, and has a background in water sports so I would not be surprised if he was open to doing some sort of SAR or help out where he can.
 
 
-
+References:
+https://www.acm.org/code-of-ethics
 
 
 
